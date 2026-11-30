@@ -1,7 +1,7 @@
 # Team thanos sus
 
 ## About
-Our course is CS3, our section is 9-Sodium, and our instructor is sir Kyle
+Our course is CS3, our section is 9-Sodium, and our instructor is sir Kyle.
 This repository is for our branching and merge conflict activity.
 
 ## Members
