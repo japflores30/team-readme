@@ -1,7 +1,7 @@
 # Team thanos sus
 
 ## About
-
+Our course is CS3, our section is 9-Sodium, and our instructor is sir Kyle
 This repository is for our branching and merge conflict activity.
 
 ## Members
@@ -18,4 +18,5 @@ This repository is for our branching and merge conflict activity.
 * To learn how to code properly
 * To get better at computer science
 * To be the **best**
+
 Ask us questions through the Issues tab.
