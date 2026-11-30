@@ -13,6 +13,10 @@ we are thanos sus and this is CS3 and We are grade 9 sodium
 
   Ashton  |  Student B  |  jerezashtonbrent  |
 
+## Meeting Schedule
+MONDAY | WEDNESDAY | FRIDAY
+9:00AM |  12:00PM  | 10:00 AM
+
 ## Contact
 
 ## Learning Goals
