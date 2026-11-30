@@ -2,7 +2,7 @@
 
 ## About
 
-We are team thanos sus. We are from 9 - sodium our class president is iannah renee gonzales and our advisor is maam caryl gelmo. and we are sus
+we are thanos sus and this is CS3 and We are grade 9 sodium
 
 ## Members
 
