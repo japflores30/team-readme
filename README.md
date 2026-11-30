@@ -2,7 +2,7 @@
 
 ## About
 
-This repository is for our branching and merge conflict activity.
+We are team thanos sus. We are from 9 - sodium our class president is iannah renee gonzales and our advisor is maam caryl gelmo. and we are sus
 
 ## Members
 
