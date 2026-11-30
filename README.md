@@ -8,9 +8,9 @@ This repository is for our branching and merge conflict activity.
 
 NAME|ROLE|GITHUB USERNAME|
 
-Jo |Student A|japflores30|
+  Jo  |  Student A  |  japflores30  |
 
-Ashton|Student B|jerezashtonbrent|
+  Ashton  |  Student B  |  jerezashtonbrent  |
 
 ## Contact
 
