@@ -6,7 +6,7 @@ This repository is for our branching and merge conflict activity.
 
 ## Members
 
-NAME|ROLE|GITHUB USERNAME|
+  NAME  |  ROLE  |  GITHUB USERNAME  |
 
   Jo  |  Student A  |  japflores30  |
 
