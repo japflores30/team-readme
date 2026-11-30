@@ -2,7 +2,7 @@
 
 ## About
 
-This repository is for our branching and merge conflict activity.
+we are thanos sus and this is CS3 and We are grade 9 sodium
 
 ## Members
 
