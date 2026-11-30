@@ -1,5 +1,16 @@
-# Team thanos sus
+ # Team thanos sus
 
+## Table of Contents
+
+[Members](#Members)
+
+[About](#About)
+
+[Meeting Schedule](#Meeting-Schedule)
+
+[Contact](#Contact)
+
+[Learning Goals](#Learning-goals)
 ## About
 Our course is CS3, our section is 9-Sodium, and our instructor is sir Kyle.
 we are thanos sus and this is CS3 and We are grade 9 sodium
