@@ -18,11 +18,10 @@ we are thanos sus and this is CS3 and We are grade 9 sodium
 
 ## Members
 
-  NAME  |  ROLE  |  GITHUB USERNAME  |
-
-  Jo  |  Student A  |  japflores30  |
-
-  Ashton  |  Student B  |  jerezashtonbrent  |
+  | NAME |  ROLE  |  GITHUB USERNAME  |
+  | --- | --- | ---|
+  | Jo |  Student A  |  [japflores30](#japflores30)  |
+  | Ashton  |  Student B  | [jerezashtonbrent](#jerezashtonbrent)  |
 
 ## Tools
 - VsCode
